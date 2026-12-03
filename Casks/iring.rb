@@ -1,6 +1,6 @@
 cask "iring" do
-  version "0.1.0-beta.5"
-  sha256 "372972a0510acc3b511c83bca2e848a82a65750ba9b5eb582dcd5b8bd5f65cbc"
+  version "0.1.0-beta.6"
+  sha256 "c1473829eb1e9b0770ae22851d444cafd4d1ac97e271b3e327923c3cf04ac15c"
 
   url "https://github.com/GitxHui/iRing/releases/download/v#{version}/iRing-v#{version}-macOS-arm64.dmg"
   name "iRing"
